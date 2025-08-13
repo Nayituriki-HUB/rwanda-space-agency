@@ -1,0 +1,5 @@
+{
+  "name": "Rwanda Space Agency Digital License",
+  "description": "A web application that generates a personalized, official-looking digital astronaut license from the Rwanda Space Agency using AI.",
+  "requestFramePermissions": []
+}
